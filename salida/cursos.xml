@@ -1,0 +1,320 @@
+<Cursos>
+  <cursos>
+    <cursos>
+      <nombre>2DAM</nombre>
+      <alumnos>
+        <alumnos>
+          <nombre>Manuel</nombre>
+          <apellidos>Abellán García</apellidos>
+          <edad>29</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Lucía</nombre>
+          <apellidos>Alonso Pérez</apellidos>
+          <edad>23</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Javier</nombre>
+          <apellidos>Aranda Molina</apellidos>
+          <edad>32</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Carmen</nombre>
+          <apellidos>Ballester Ruiz</apellidos>
+          <edad>21</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>David</nombre>
+          <apellidos>Barrera López</apellidos>
+          <edad>27</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Ana</nombre>
+          <apellidos>Caballero Torres</apellidos>
+          <edad>30</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Laura</nombre>
+          <apellidos>Cano Fernández</apellidos>
+          <edad>22</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Sergio</nombre>
+          <apellidos>Castillo Serrano</apellidos>
+          <edad>28</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Elena</nombre>
+          <apellidos>Díaz Romero</apellidos>
+          <edad>24</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Beatriz</nombre>
+          <apellidos>Esteban Ortega</apellidos>
+          <edad>26</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Paula</nombre>
+          <apellidos>García León</apellidos>
+          <edad>20</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Andrés</nombre>
+          <apellidos>Gil Navarro</apellidos>
+          <edad>35</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Patricia</nombre>
+          <apellidos>Gómez Ríos</apellidos>
+          <edad>19</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Alberto</nombre>
+          <apellidos>González Vidal</apellidos>
+          <edad>40</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Carlos</nombre>
+          <apellidos>Ibáñez Moreno</apellidos>
+          <edad>38</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Irene</nombre>
+          <apellidos>Lozano Pérez</apellidos>
+          <edad>21</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Víctor</nombre>
+          <apellidos>Martínez Cano</apellidos>
+          <edad>36</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Alba</nombre>
+          <apellidos>Molina Sáez</apellidos>
+          <edad>23</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Daniel</nombre>
+          <apellidos>Navarro Ruiz</apellidos>
+          <edad>27</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Luis</nombre>
+          <apellidos>Pérez Duarte</apellidos>
+          <edad>41</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Marta</nombre>
+          <apellidos>Ramírez Torres</apellidos>
+          <edad>24</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Hugo</nombre>
+          <apellidos>Romero Gil</apellidos>
+          <edad>22</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Claudia</nombre>
+          <apellidos>Sánchez Vera</apellidos>
+          <edad>25</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Nuria</nombre>
+          <apellidos>Vega Castillo</apellidos>
+          <edad>20</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+      </alumnos>
+    </cursos>
+    <cursos>
+      <nombre>1DAW</nombre>
+      <alumnos>
+        <alumnos>
+          <nombre>Marcos</nombre>
+          <apellidos>Aguilar Torres</apellidos>
+          <edad>26</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Beatriz</nombre>
+          <apellidos>Alarcón Pérez</apellidos>
+          <edad>23</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Sergio</nombre>
+          <apellidos>Alonso García</apellidos>
+          <edad>28</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Lucía</nombre>
+          <apellidos>Aranda Ruiz</apellidos>
+          <edad>24</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Carmen</nombre>
+          <apellidos>Barrera Ibáñez</apellidos>
+          <edad>21</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Andrés</nombre>
+          <apellidos>Caballero Ortega</apellidos>
+          <edad>29</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Paula</nombre>
+          <apellidos>Calvo Martínez</apellidos>
+          <edad>22</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Adriana</nombre>
+          <apellidos>Cano Sáez</apellidos>
+          <edad>25</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Hugo</nombre>
+          <apellidos>Castillo Fernández</apellidos>
+          <edad>20</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Marta</nombre>
+          <apellidos>Díaz Navarro</apellidos>
+          <edad>31</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Patricia</nombre>
+          <apellidos>Escudero León</apellidos>
+          <edad>19</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Irene</nombre>
+          <apellidos>Fernández Bravo</apellidos>
+          <edad>24</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Alejandro</nombre>
+          <apellidos>García Serrano</apellidos>
+          <edad>30</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Laura</nombre>
+          <apellidos>Gil Torres</apellidos>
+          <edad>32</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>David</nombre>
+          <apellidos>Gómez Vidal</apellidos>
+          <edad>27</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Elena</nombre>
+          <apellidos>González Duarte</apellidos>
+          <edad>23</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Claudia</nombre>
+          <apellidos>Ibáñez Romero</apellidos>
+          <edad>25</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Nuria</nombre>
+          <apellidos>Martínez Ríos</apellidos>
+          <edad>20</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Alberto</nombre>
+          <apellidos>Molina Vega</apellidos>
+          <edad>28</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Daniel</nombre>
+          <apellidos>Ortega Cruz</apellidos>
+          <edad>26</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Iván</nombre>
+          <apellidos>Ramírez Sánchez</apellidos>
+          <edad>37</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Lucía</nombre>
+          <apellidos>Romero García</apellidos>
+          <edad>24</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Pablo</nombre>
+          <apellidos>Sánchez Molina</apellidos>
+          <edad>41</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Ana</nombre>
+          <apellidos>Torres Gil</apellidos>
+          <edad>21</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Víctor</nombre>
+          <apellidos>Valera León</apellidos>
+          <edad>30</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>José</nombre>
+          <apellidos>Vidal Herrera</apellidos>
+          <edad>38</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+        <alumnos>
+          <nombre>Elena</nombre>
+          <apellidos>Zapata Gómez</apellidos>
+          <edad>28</edad>
+          <fechaRegistro>2025-11-28T00:34:37</fechaRegistro>
+        </alumnos>
+      </alumnos>
+    </cursos>
+  </cursos>
+</Cursos>
